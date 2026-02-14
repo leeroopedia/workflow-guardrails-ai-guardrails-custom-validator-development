@@ -1,0 +1,4 @@
+guardrails-ai>=0.5.0
+litellm>=1.0.0
+pydantic>=2.0.0
+pytest>=7.0.0

@@ -1,0 +1,36 @@
+# Default configuration for custom validator examples.
+#
+# These values are used by the example scripts when no command-line
+# overrides are provided.
+
+# LLM model to use for examples (via LiteLLM)
+model: "gpt-3.5-turbo"
+
+# Word count validator defaults
+word_count:
+  min_words: 10
+  max_words: 200
+
+# Sentiment validator defaults
+sentiment:
+  target_sentiment: "positive"
+  threshold: 0.5
+
+# Regex pattern validator defaults
+regex_pattern:
+  pattern: "^[A-Z].*\\.$"
+  match: true
+
+# Profanity-free validator defaults
+profanity_free:
+  blocklist:
+    - "spam"
+    - "scam"
+    - "clickbait"
+    - "phishing"
+  case_sensitive: false
+
+# Validation settings
+validation:
+  on_fail: "exception"
+  num_reasks: 1
